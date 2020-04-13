@@ -13,7 +13,7 @@ To use TwometerVR, you need:
 3. Start a game and have fun
 
 ## DK2 Users
-I am a Oculus DK2 user, and I had some problems with the setup, so here is my troubleshooting:
+I am a Oculus DK2 user, and I had some problems with the setup, so here is my setup guide:
 
 1. Download the latest official Oculus App. Don't bother with the old beta runtimes (they produced lots of BSODs for me).
 2. Install this app with **the headset completely disconnected**. If you don't disconnect, it won't install, ask for computer restarts and in general be very annoying (ask me how I know).
