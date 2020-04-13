@@ -1,5 +1,3 @@
-# Twometer VR Protocol
-
 ## Protocol Controller <-> Service
 ### ControllerInfoPacket
 ```
