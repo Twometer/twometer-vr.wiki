@@ -5,7 +5,7 @@ Twometer VR is a project intended for people that already have a virtual reality
 To use TwometerVR, you need:
 - A virtual reality headset
 - A webcam that can do at least 30fps
-- The TwometerVR controllers. Build instructions can be found here (TODO: insert link)
+- The TwometerVR controllers. Build instructions can be found [here](https://github.com/Twometer/twometer-vr/wiki/Hardware)
 
 ## Getting started
 1. First, install the SteamVR driver using the installer PowerShell script provided in the download
