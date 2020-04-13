@@ -1,3 +1,5 @@
+This page describes the technical implementation details of the communication between the controllers, service and SteamVR driver.
+
 ## Protocol Controller <-> Service
 The protocol that is used between the Twometer VR Service (`TVRSvc`) and the individual hand controllers. This synchronizes button presses and gyroscope data with the PC.
 
