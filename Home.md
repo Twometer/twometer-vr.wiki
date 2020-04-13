@@ -17,8 +17,9 @@ I am a Oculus DK2 user, and I had some problems with the setup, so here is my tr
 
 1. Download the latest official Oculus App. Don't bother with the old beta runtimes (they produced lots of BSODs for me).
 2. Install this app with **the headset completely disconnected**. If you don't disconnect, it won't install, ask for computer restarts and in general be very annoying (ask me how I know).
-3. In the Oculus app, under Settings->General enable unknown sources if it is not.
-4. Install SteamVR and the TVR driver using the installer script
+3. After installation is complete, skip all setup steps and ignore all "DK2 is not supported!!" warnings.
+4. In the Oculus app, under `Settings` -> `General` enable `unknown sources` if it is not.
+5. Install SteamVR and the TVR driver using the installer script
 
 ## Beat Saber
 I developed this because I wanted to play Beat Saber. However, getting a button click of the controllers through to the Beat Saber engine is not as simple as it may seem, and to save you some time, I have some simple setup steps for you so that it works flawlessly. This also works with any other game that uses the legacy controller map:
