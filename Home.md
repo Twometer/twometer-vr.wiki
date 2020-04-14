@@ -9,7 +9,7 @@ To use TwometerVR, you need:
 
 ## Getting started
 1. First, install the SteamVR driver using the installer PowerShell script provided in the download
-2. Configure the tracking service with your camera's parameters (see tutorial here [here](https://github.com/Twometer/twometer-vr/wiki/Configuration))
+2. Configure the tracking service with your camera's parameters (see tutorial [here](https://github.com/Twometer/twometer-vr/wiki/Configuration))
 3. Start the TwometerVR service
 4. Start a game and have fun
 
