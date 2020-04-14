@@ -1,7 +1,7 @@
 Configuration is done in the JSON file `tvrconfig.json`. All units are meters.
 
 ## Camera Settings
-- `CameraIndex`: Which system camera should be used for tracking if there are more. Corresponds to the OpenCV `VideoCapture` camera index.
+- `CameraIndex`: Which system camera should be used for tracking. You only need this if you have more than one webcam installed. Corresponds to the OpenCV `VideoCapture` camera index.
 - `FrameWidth` and `FrameHeight`: How big the tracking frame should be. Set this to the maximum, so for example for a Full HD webcam, use `FrameWidth: 1920` and `FrameHeight: 1080`, to get the maximum tracking space. If you can't use the maximum resolution because of CPU power, then use a lower resolution but the maximum aspect ratio, e.g. 1280x720
 - `FocalLength`: The perceived focal length of the camera (TODO make a tool to determine this)
 - `SphereSize`: The size of the tracker sphere in the real world. If you use my models, this is 0.04m (4cm)
