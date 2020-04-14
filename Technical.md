@@ -5,10 +5,6 @@ This page contains some general technical details for this project
 - Y: To the top
 - Z: Away from the screen
 
-- Rotation X: Pitch
-- Rotation Y: Yaw
-- Rotation Z: Roll
-
 ## Buttons
 | ID | Color | Hand |
 |----|-------|------|
