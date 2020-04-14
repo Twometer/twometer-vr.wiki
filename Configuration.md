@@ -17,5 +17,5 @@ Configuration is done in the JSON file `tvrconfig.json`. All units are meters.
 
 ## Calibration Settings
 - `BrightnessThrehold`: At startup, the camera calibrates by reducing exposure until the mean brightness of all pixels is below this threshold. If the tool never exits calibration mode, you may want to increase this.
-- `WarmupFrames`: How many frames it takes for the camera to adjust after initialization
+- `WarmupFrames`: How many frames to wait for the camera to adjust after initialization
 - `CooldownFrames`: How many frames to wait after adjusting exposure until measuring brightness
