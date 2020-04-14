@@ -5,8 +5,15 @@ This page contains some general technical details for this project
 - Y: To the top
 - Z: Away from the screen
 
-## Buttons
+## Controllers
 | ID | Color | Hand |
 |----|-------|------|
 |0   |Red    | left |
 |1   |Blue   |right |
+
+## Buttons
+| ID | Button|Comment|
+|----|-------|-------|
+|0   |None   ||
+|1   |A      ||
+|2   |B      |unused|
