@@ -14,6 +14,7 @@ Configuration is done in the JSON file `tvrconfig.json`. All units are meters.
 - `RightInvertPitch`: Whether to invert the pitch for the right controller
 - `PoseResetDelay`: How long you have to hold both A buttons down until the pose reset triggers.
 - `ControllerLength`: The length of the controller, measured from the center of the sphere to the charging port. Used to determine the rotational origin, because the camera can only track the sphere at the tip of the controller.
+- `ZOffset`: How to translate all controllers in Z direction. Useful for bigger rooms.
 
 ## Calibration Settings
 - `BrightnessThrehold`: At startup, the camera calibrates by reducing exposure until the mean brightness of all pixels is below this threshold. If the tool never exits calibration mode, you may want to increase this.
