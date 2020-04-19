@@ -13,7 +13,7 @@ The protocol that is used between the TwometerVR Service (`TVR.Service`) and the
 
 
 ## Protocol Service <-> Driver
-For the communication between the service and the driver. The service regularly pushes updates to the driver, including controller pose data (position & rotation) and button states
+The protocol that is used for the communication between the service and the driver. The service regularly pushes updates to the driver, including controller pose data (position & rotation) and button states
 
 ### DriverPacket
 ```
