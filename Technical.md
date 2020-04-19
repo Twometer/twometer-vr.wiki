@@ -1,4 +1,4 @@
-This page contains some general technical details for this project
+This page contains some general technical details for this project.
 
 ## Coordinate system
 - X: To the right
@@ -8,8 +8,8 @@ This page contains some general technical details for this project
 ## Controllers
 | ID | Color | Hand |
 |----|-------|------|
-|0   |Red    | left |
-|1   |Blue   |right |
+|0   |Red    | Left |
+|1   |Blue   |Right |
 
 ## Buttons
 | ID | Button|Comment|
