@@ -1,10 +1,10 @@
 ## About TwometerVR
-Twometer VR is a project intended for people that already have a virtual reality headset such as the Oculus DK2, but no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial alternatives such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
+Twometer VR is a project intended for people who already have a virtual reality headset such as Oculus DK2, but no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial devices such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
 
 ## Prerequisites
 To use TwometerVR, you need:
 - A virtual reality headset
-- A webcam that can do at least 30fps (and preferably HD (16:9), or you will have a very small tracking space)
+- A webcam that can do at least 30fps (and preferably HD (16:9), otherwise you will have a very small tracking space)
 - The TwometerVR controllers. Build instructions can be found [here](https://github.com/Twometer/twometer-vr/wiki/Hardware)
 
 ## Getting started
