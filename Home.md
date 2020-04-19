@@ -1,5 +1,5 @@
 ## About TwometerVR
-Twometer VR is a project intended for people who already have a virtual reality headset such as Oculus DK2, but no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial devices such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
+TwometerVR is a project intended for people who already have a virtual reality headset such as Oculus DK2, but no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial devices such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
 
 ## Prerequisites
 To use TwometerVR, you need:
