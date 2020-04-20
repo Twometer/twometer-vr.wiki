@@ -10,9 +10,9 @@ The trackers consist of electronics and a shell. The electronics are on a PCB, w
 
 https://easyeda.com/Twometer/twometer-vr
 
-The main chip on the board is an ESP8266-12E microcontroller, to which you can flash the code (`TVR.Firmware.V2`) in this repository using a programmer. You will also need an MPU9250 accelerometer/gyroscope/magnetometer chip.
+The main chip on the board is an ESP8266-12E microcontroller, to which you can flash the code (`TVR.Firmware`) in this repository using a programmer. You will also need an MPU9250 accelerometer/gyroscope/magnetometer chip.
 
-You could probably do all this on a perfboard, but I don't think you _want_ to do that.
+You _could_ probably do all this on a perfboard, but I don't think you _want_ to do that.
 
 ## The tracker ball
 Twometer VR works by tracking red and blue glowing balls on top of the controllers. These can be found in the `hw/` folder and are called `sphere.stl`. Print those *in white* (or order a 3D print), and put red and blue LEDs inside respectively (not both in one, or you will get purple and it will not work). Then, print `sphere_adapter.stl` and glue it to the bottom of the sphere. This is the cylindrical part that you will later stick into the handle.
