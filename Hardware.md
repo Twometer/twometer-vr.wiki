@@ -8,9 +8,9 @@ So, you want to build your own VR controllers? Let's go.
 ## Electronics
 The trackers consist of electronics and a shell. The electronics are on a PCB, which you can either mill on a CNC (that's how I did it, so the PCB is single-sided) or order from a bord house such as JLC. The EDA files and the BOM can be found here: 
 
-http://easyeda.com/Twometer/twometer-vr-controller
+https://easyeda.com/Twometer/twometer-vr
 
-The main chip on the board is an ESP8266-12E microcontroller, to which you can flash the code in this repository using a programmer. You will also need an MPU6050 accelerometer/gyroscope chip. For better accuracy, you can also add a magnetometer chip that is compatible with the MPU6050.
+The main chip on the board is an ESP8266-12E microcontroller, to which you can flash the code (`TVR.Firmware.V2`) in this repository using a programmer. You will also need an MPU9250 accelerometer/gyroscope/magnetometer chip.
 
 You could probably do all this on a perfboard, but I don't think you _want_ to do that.
 
