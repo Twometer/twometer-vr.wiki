@@ -6,7 +6,7 @@ So, you want to build your own VR controllers? Let's go.
 - Patience.
 
 ## Electronics
-The trackers consist of electronics and a shell. The electronics are on a PCB, which you can either mill on a CNC (that's how I did it, so the PCB is single-sided) or order from a bord house such as JLC. The EDA files and the BOM can be found here: 
+The trackers consist of electronics and a shell. The electronics are on a PCB, which you can either mill on a CNC (that's how I did it, so the main PCB is single-sided) or order from a bord house such as JLC (use the provided double-layer PCB). The EDA files and the BOM can be found here: 
 
 https://easyeda.com/Twometer/twometer-vr
 
