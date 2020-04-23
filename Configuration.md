@@ -1,5 +1,7 @@
 You do the configuration in the JSON file `tvrconfig.json`. All units are given in meters.
 
+For easier configuration, you can use the setup wizard (`TVR.Service.Wizard`), which is also provided in the download
+
 ## Camera Settings
 - `CameraIndex`: The system camera to be used for tracking. You only need this if you have more than one webcam installed. Corresponds to the OpenCV `VideoCapture` camera index.
 - `FrameWidth` and `FrameHeight`: The size of the tracking frame. Set this to the maximum, for example, for a Full HD webcam, use `FrameWidth: 1920` and `FrameHeight: 1080` to get the maximum tracking space. If you can't use the maximum resolution because of CPU power restrictions, use a lower resolution but the maximum aspect ratio, e.g. 1280x720.
