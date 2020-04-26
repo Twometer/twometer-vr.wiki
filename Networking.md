@@ -1,14 +1,14 @@
 This page describes the technical implementation details of the communication between the controllers, the service and the SteamVR driver.
 
 ## Server Discovery
-The controllers must discover the server to push their metadata to. This is solved using a UDP broadcast. The controller broadcasts the (randomly chosen) 4-byte discovery sequence `0x79 0x65 0x65 0x74` to all devices on the subnet on port `12743`. The server listens for theses sequences and if one is received, returns its local IP address as a NUL-terminated ASCII string to the controller. The controller then opens a TCP connection to the server on port `12742` to which it streams motion and button data.
+The controllers must discover the server to push their metadata to. This is solved using a UDP broadcast. The controller broadcasts the (randomly chosen) 4-byte discovery sequence `0x79 0x65 0x65 0x74` to all devices on the subnet on port `12743`. The server listens for theses sequences and if one is received, returns its local IP address as a NUL-terminated ASCII string to the controller. The controller then starts streaming motion and button data via UDP to the server on port `12742`.
 
 ## Protocol Controller <-> Service
 The protocol that is used between the TwometerVR Service (`TVR.Service`) and the individual hand controllers. This synchronizes button presses and gyroscope data with the PC.
 
 ### ControllerInfoPacket
 ```
-[int16 length][byte controllerId][byte buttonPressCount][byte[] buttonPresses][float yaw][float pitch][float roll]
+[byte controllerId][byte buttonPressCount][byte[] buttonPresses][float yaw][float pitch][float roll]
 ```
 
 
