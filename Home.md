@@ -6,7 +6,7 @@ TwometerVR is a project intended for people who already have a virtual reality h
 ## Prerequisites
 To use TwometerVR, you need:
 - A virtual reality headset
-- A webcam with at least 30fps (and preferably HD (16:9), otherwise you will have a very small tracking space)
+- A webcam with **at least** 30fps (and preferably HD (16:9), otherwise you will have a very small tracking space)
 - The TwometerVR controllers. Build instructions can be found [here](https://github.com/Twometer/twometer-vr/wiki/Hardware)
 
 ## Getting started
