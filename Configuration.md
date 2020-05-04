@@ -1,6 +1,6 @@
 You do the configuration in the JSON file `tvrconfig.json`. All units are given in meters.
 
-For easier configuration, you can use the setup wizard (`TVR.Service.Wizard`), which is also provided in the download
+For easier configuration, once it is finished, you can use the setup wizard (`TVR.Service.Wizard`), which is also provided in the download.
 
 ## Camera Settings
 - `CameraIndex`: The system camera to be used for tracking. You only need this if you have more than one webcam installed. Corresponds to the OpenCV `VideoCapture` camera index.
