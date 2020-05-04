@@ -11,8 +11,21 @@ The protocol that is used between the TwometerVR Service (`TVR.Service`) and the
 [byte controllerId][byte buttonPressCount][byte[] buttonPresses][float yaw][float pitch][float roll]
 ```
 
-### CalibrationCompletePacket
-Once calibration is completed, the controller sends a message containing `0xFF 0xFF` to notify the server that it finished calibration.
+### StatusPacket
+Used to notify the server about the state of the controller
+
+The `0xFF` is used to indicate that this is a status message.
+```
+[0xFF][byte status]
+```
+
+#### Available status codes
+- `0x00`: Connected
+- `0x01`: Begin calibration mode
+- `0x02`: Begin calibrating magnetometer
+- `0x03`: Exit calibration mode
+- `0x04`: Begin calculating offsets
+- `0x05`: Controller ready
 
 ## Protocol Service <-> Driver
 The protocol that is used for the communication between the service and the driver. The service regularly pushes updates to the driver, including controller pose data (position & rotation) and button states
