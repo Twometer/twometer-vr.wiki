@@ -9,7 +9,7 @@ For easier configuration, once it is finished, you can use the setup wizard (`TV
 - `SphereSize`: The size of the tracker sphere in the real world. If you use my models, this is 0.04m (4cm).
 - `PixelsPerMeter`: The number of pixels it takes for the sphere to travel one meter in the XY plane, after perspective correction. (Same TODO, same tool!)
 - `HeightAboveGround`: The distance of the camera from the ground
-- `Latency`: The size of the low-pass filter. Higher values mean slower response time (higher latency), but smoother movement. Lower values mean fast response, but choppy and glitchy movement.
+- `Latency`: The size of the low-pass filter's ring buffer. Higher values mean slower response time (higher latency), but smoother movement. Lower values mean fast response, but choppy and glitchy movement.
 
 ## Tracker Settings
 - `LeftInvertPitch`: Whether to invert the pitch for the left controller
