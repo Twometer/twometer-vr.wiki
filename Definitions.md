@@ -1,4 +1,4 @@
-This page contains some general technical details for this project.
+This page contains some general technical definitions for this project.
 
 ## Coordinate system
 - X: To the right
