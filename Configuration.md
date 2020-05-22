@@ -12,8 +12,6 @@ For easier configuration, once it is finished, you can use the setup wizard (`TV
 - `Latency`: The size of the low-pass filter's ring buffer. Higher values mean slower response time (higher latency), but smoother movement. Lower values mean fast response, but choppy and glitchy movement.
 
 ## Tracker Settings
-- `LeftInvertPitch`: Whether to invert the pitch for the left controller
-- `RightInvertPitch`: Whether to invert the pitch for the right controller
 - `PoseResetDelay`: How long you must hold down both A buttons until the pose reset triggers.
 - `ControllerLength`: The length of the controller, measured from the center of the sphere to the charging port. Used to determine the rotational origin, because the camera can only track the sphere at the tip of the controller.
 - `ZOffset`: How to translate all controllers in Z direction. Useful for larger rooms.
