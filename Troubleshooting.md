@@ -1,4 +1,3 @@
-# Troubleshooting
 This page contains troubleshooting tips for the various components involved in a good VR experience
 
 ## TwometerVR
