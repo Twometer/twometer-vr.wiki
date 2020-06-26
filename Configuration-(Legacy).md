@@ -1,4 +1,7 @@
-** THIS IS LEGACY CONFIG DOCUMENTATION **
+# ⚠️ THIS IS LEGACY CONFIG DOCUMENTATION ⚠️
+
+
+
 
 You do the configuration in the JSON file `tvrconfig.json`. All units are given in meters.
 
