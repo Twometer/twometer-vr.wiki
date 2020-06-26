@@ -6,14 +6,13 @@ TwometerVR is a project intended for people who already have a virtual reality h
 ## Prerequisites
 To use TwometerVR, you need:
 - A virtual reality headset
-- A webcam with **at least** 30fps (and preferably HD (16:9), otherwise you will have a very small tracking space)
+- A webcam with **at least** 30fps (and preferably 16:9 HD, otherwise you will have a very small tracking space)
 - The TwometerVR controllers. Build instructions can be found [here](https://github.com/Twometer/twometer-vr/wiki/Hardware)
 
 ## Getting started
-1. Install the SteamVR driver using the installer PowerShell script provided in the download.
-2. Configure the tracking service with your camera's parameters (see tutorial [here](https://github.com/Twometer/twometer-vr/wiki/Configuration)).
-3. Start the TwometerVR service.
-4. Start a game and have fun.
+1. Download and install the TwometerVR Service from the GitHub release page
+2. Start TwometerVR and set up your camera and controller using the setup assistant.
+3. Begin playing and have fun :)
 
 ## DK2 Users
 I am an Oculus DK2 user, and I had some problems with the setup, so here is my setup guide:
@@ -25,7 +24,7 @@ I am an Oculus DK2 user, and I had some problems with the setup, so here is my s
 5. Install SteamVR and the TVR driver using the installer script.
 
 ## Beat Saber
-I developed this to play Beat Saber. However, getting a button click of the controllers through to the Beat Saber engine is not as simple as it may seem, and to save you time, I have some simple setup steps for you so that it works flawlessly. This also works with any other game that uses the legacy controller map:
+I developed this to play Beat Saber. However, getting a button click of the controllers through to Beat Saber is not as simple as it may seem, and to save you time, I have some simple setup steps for you so that it works flawlessly. This also works with any other game that uses the legacy controller map:
 
 1. Start SteamVR, connect everything and go to the Controller Settings.
 2. Open the Controller Mappings for Beat Saber in the window that pops up.
