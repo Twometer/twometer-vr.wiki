@@ -1,9 +1,5 @@
-<p align="center">
-  <img width="72" height="72" src="https://github.com/Twometer/twometer-vr/blob/master/Artwork/Icon512.png?raw=true">
-  <h1 align="center">Twometer VR</h1>
-</p>
-
-TwometerVR is a project intended for people who have a virtual reality headset such as the Oculus DK2, which has no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial devices such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
+## About
+TwometerVR is a project intended for people who have a virtual reality headset such as the Oculus DK2, that have no hand trackers/controllers to go along with it. It provides an open-source alternative to expensive commercial devices such as PS Move or the official Oculus Touch trackers. Currently, TwometerVR works with SteamVR and Windows.
 
 ## Prerequisites
 To use TwometerVR, you need:
