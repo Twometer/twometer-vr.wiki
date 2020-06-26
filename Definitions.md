@@ -1,9 +1,10 @@
 This page contains some general technical definitions for this project.
 
 ## Coordinate system
-- X: To the right
-- Y: To the top
-- Z: Away from the screen
+Standing in front of the camera, and looking towards it, the coordinate system is as follows:
+- X: Towads the right
+- Y: Towards the top
+- Z: Away from the camera
 
 ## Controllers
 | ID | Color | Hand |
