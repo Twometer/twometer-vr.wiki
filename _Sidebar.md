@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Twometer/twometer-vr/wiki)
 
-**For gamers**
+**For makers**
 
 * [Building](https://github.com/Twometer/twometer-vr/wiki/Hardware)
 
