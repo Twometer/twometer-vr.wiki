@@ -1,1 +1,1 @@
-by Twometer, released unter MIT license
+by Twometer, released under MIT license
